@@ -1,0 +1,162 @@
+{
+  "logreg": [
+    {
+      "params": {
+        "C": 0.01
+      },
+      "val_accuracy": 0.8757440476190477,
+      "val_macro_f1": 0.8751295371265595,
+      "fit_seconds": 40.26106865100019
+    },
+    {
+      "params": {
+        "C": 0.1
+      },
+      "val_accuracy": 0.8757440476190477,
+      "val_macro_f1": 0.875496767174122,
+      "fit_seconds": 38.14568462099987
+    },
+    {
+      "params": {
+        "C": 1.0
+      },
+      "val_accuracy": 0.8735119047619048,
+      "val_macro_f1": 0.873076218656873,
+      "fit_seconds": 18.548654933000307
+    }
+  ],
+  "knn": [
+    {
+      "params": {
+        "k": 1,
+        "weights": "uniform"
+      },
+      "val_accuracy": 0.8147321428571429,
+      "val_macro_f1": 0.8140037313447577,
+      "fit_seconds": 0.013053980999757187
+    },
+    {
+      "params": {
+        "k": 1,
+        "weights": "distance"
+      },
+      "val_accuracy": 0.8147321428571429,
+      "val_macro_f1": 0.8140037313447577,
+      "fit_seconds": 0.005010717000004661
+    },
+    {
+      "params": {
+        "k": 3,
+        "weights": "uniform"
+      },
+      "val_accuracy": 0.8117559523809523,
+      "val_macro_f1": 0.8090585108539701,
+      "fit_seconds": 0.005793021000044973
+    },
+    {
+      "params": {
+        "k": 3,
+        "weights": "distance"
+      },
+      "val_accuracy": 0.8221726190476191,
+      "val_macro_f1": 0.8198464166013665,
+      "fit_seconds": 0.004958811000051355
+    },
+    {
+      "params": {
+        "k": 5,
+        "weights": "uniform"
+      },
+      "val_accuracy": 0.8050595238095238,
+      "val_macro_f1": 0.8018162253822584,
+      "fit_seconds": 0.004227490000175749
+    },
+    {
+      "params": {
+        "k": 5,
+        "weights": "distance"
+      },
+      "val_accuracy": 0.8117559523809523,
+      "val_macro_f1": 0.8089872446758067,
+      "fit_seconds": 0.00454455399994913
+    },
+    {
+      "params": {
+        "k": 7,
+        "weights": "uniform"
+      },
+      "val_accuracy": 0.8043154761904762,
+      "val_macro_f1": 0.8019383127035145,
+      "fit_seconds": 0.004661811999994825
+    },
+    {
+      "params": {
+        "k": 7,
+        "weights": "distance"
+      },
+      "val_accuracy": 0.8087797619047619,
+      "val_macro_f1": 0.8064929086439868,
+      "fit_seconds": 0.0044932669998161145
+    }
+  ],
+  "svm": [
+    {
+      "params": {
+        "C": 10.0,
+        "gamma": "scale"
+      },
+      "val_accuracy": 0.9203869047619048,
+      "val_macro_f1": 0.9203503884273577,
+      "fit_seconds": 22.401950815999953
+    },
+    {
+      "params": {
+        "C": 100.0,
+        "gamma": "scale"
+      },
+      "val_accuracy": 0.9203869047619048,
+      "val_macro_f1": 0.9203503884273577,
+      "fit_seconds": 22.025671081999917
+    }
+  ],
+  "rf": [
+    {
+      "params": {
+        "max_depth": null
+      },
+      "val_accuracy": 0.8675595238095238,
+      "val_macro_f1": 0.866726361023984,
+      "fit_seconds": 4.093096014999901
+    },
+    {
+      "params": {
+        "max_depth": 30
+      },
+      "val_accuracy": 0.8683035714285714,
+      "val_macro_f1": 0.8672258217693228,
+      "fit_seconds": 4.925823954999942
+    }
+  ],
+  "mlp": [
+    {
+      "params": {
+        "hidden": [
+          256
+        ]
+      },
+      "val_accuracy": 0.9002976190476191,
+      "val_macro_f1": 0.9000344103706474,
+      "fit_seconds": 79.55077969700005
+    },
+    {
+      "params": {
+        "hidden": [
+          512
+        ]
+      },
+      "val_accuracy": 0.9055059523809523,
+      "val_macro_f1": 0.9053767447661739,
+      "fit_seconds": 97.77660586599995
+    }
+  ]
+}

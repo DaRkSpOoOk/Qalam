@@ -1,0 +1,12 @@
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Model & Features & Acc.\ (\%) & Macro-F1 & Top-3 (\%) & Kappa & Train (s) & Infer.\ (ms)\\
+\midrule
+Logistic Regression & HOG & 88.30 & 0.8830 & 95.98 & 0.8787 & 43.2 & 0.01 \\
+k-NN & normalised pixels & 81.73 & 0.8164 & 91.61 & 0.8105 & 0.0 & 0.10 \\
+SVM (RBF) & HOG & 91.58 & 0.9161 & 96.82 & 0.9127 & 27.5 & 7.44 \\
+Random Forest & HOG & 87.62 & 0.8758 & 95.83 & 0.8716 & 10.0 & 0.04 \\
+MLP & HOG & 90.36 & 0.9034 & 96.52 & 0.9000 & 102.9 & 0.01 \\
+CNN & learned & 98.12 ± 0.03 & 0.9809 & 99.82 & 0.9802 & 26.6 & 0.47 \\
+\bottomrule
+\end{tabular}
