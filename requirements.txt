@@ -1,0 +1,31 @@
+# Python 3.12.  Install with:
+#   python3 -m venv .venv
+#   source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# On Linux, the default PyTorch wheels include CUDA.  If you need a specific
+# CUDA build, install torch/torchvision from https://download.pytorch.org/whl/
+# first and then install the remaining packages.
+
+numpy==2.5.4
+pandas==3.1.2
+matplotlib==3.11.2
+scipy==1.18.1
+scikit-learn==1.9.1
+scikit-image==0.26.0
+joblib==1.6.0
+tqdm==4.70.1
+pillow==13.0.0
+
+torch==2.11.0
+torchvision==0.26.0
+
+streamlit==1.68.0
+streamlit-drawable-canvas==0.13.0
+
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+
+# Optional: only needed to regenerate the browser screenshot in the report.
+# playwright==1.65.3

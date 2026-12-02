@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# Downloaded data and generated model/prediction files
+data/*
+!data/.gitkeep
+!data/README.md
+models/*.pt
+models/*.pth
+results/*.npz
+results/*.pt
+
+# Local logs and submission bundles
+logs/
+submission/
+*.log
+
+# LaTeX build files
+*.aux
+*.out
+*.toc
+*.nav
+*.snm
+*.vrb
+*.bbl
+*.blg
+*.synctex.gz
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Stray copies of the university wordmark
+qu_coc_logo*.jpg
+
+# Local course documents, branding and private deliverable screenshots
+/report/
+/presentation/
+/assets/
+results/figures/fig_demo.png
+results/figures/fig_demo.pdf
